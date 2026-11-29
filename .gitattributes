@@ -1,0 +1,4 @@
+* text=auto
+
+# Preserve the authorized upstream catalog content and line endings verbatim.
+src/NetX12/Content/Maps/** text eol=lf whitespace=-blank-at-eol,-space-before-tab

@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageId>NetX12</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Gunjit Chhatwal</Authors>
+    <Description>A streaming X12 parser, validator, writer, and conversion toolkit for .NET 11.</Description>
+    <PackageLicenseExpression>Apache-2.0 AND BSD-3-Clause</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://github.com/gunjitchhhatwal/netX12</PackageProjectUrl>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/gunjitchhhatwal/netX12</RepositoryUrl>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+    <None Update="Content\Maps\*.xml;Content\Maps\PYX12-LICENSE.txt"
+          CopyToOutputDirectory="PreserveNewest"
+          TargetPath="NetX12\Maps\%(Filename)%(Extension)"
+          Pack="true"
+          PackagePath="contentFiles\any\any\NetX12\Maps\%(Filename)%(Extension)">
+      <PackageCopyToOutput>true</PackageCopyToOutput>
+      <BuildAction>Content</BuildAction>
+    </None>
+  </ItemGroup>
+</Project>

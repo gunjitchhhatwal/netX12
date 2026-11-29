@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NetX12/NetX12.csproj" />
+    <Project Path="src/NetX12.Cli/NetX12.Cli.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NetX12.Tests/NetX12.Tests.csproj" />
+  </Folder>
+</Solution>
